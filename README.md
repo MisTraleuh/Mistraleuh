@@ -11,8 +11,8 @@
   <a href="https://discord.com/users/474143573928050710"><img src="https://img.shields.io/badge/Discord-MisTrale-EAF711?style=flat-square&labelColor=0d1117&logo=discord&logoColor=EAF711" alt="MisTrale on Discord"/></a>
   <a href="https://www.fiverr.com/mistrale"><img src="https://img.shields.io/badge/Fiverr-Profile-EAF711?style=flat-square&labelColor=0d1117&logo=fiverr&logoColor=EAF711" alt="MisTrale on Fiverr"/></a>
   <br/>
-  <a href="https://github.com/MisTraleuh"><img src="https://komarev.com/ghpvc/?username=MisTraleuh&label=PROFILE+VIEWS&color=EAF711&style=flat-square&labelColor=0d1117"/></a>
-  <a href="https://github.com/MisTraleuh?tab=followers"><img src="https://img.shields.io/github/followers/MisTraleuh?label=FOLLOWERS&style=flat-square&color=EAF711&labelColor=0d1117"/></a>
+  <a href="https://github.com/MisTraleuh"><img src="https://komarev.com/ghpvc/?username=MisTraleuh&label=PROFILE+VIEWS&color=EAF711&style=flat-square&labelColor=0d1117" alt="GitHub profile views"/></a>
+  <a href="https://github.com/MisTraleuh?tab=followers"><img src="https://img.shields.io/github/followers/MisTraleuh?label=FOLLOWERS&style=flat-square&color=EAF711&labelColor=0d1117" alt="GitHub followers"/></a>
 
 </div>
 
