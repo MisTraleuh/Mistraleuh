@@ -123,7 +123,7 @@ const mistrale = {
 ## <samp>// github metrics</samp>
 
 <div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=mistraleuh&theme=tokyonight&hide_border=true&background=0d1117&ring=EAF711&fire=EAF711&currStreakLabel=EAF711&v=2"/>
+  <img height="170" src="https://streak-stats.demolab.com?user=mistraleuh&theme=tokyonight&hide_border=true&background=0d1117&ring=EAF711&fire=EAF711&currStreakLabel=EAF711&v=20261214" alt="GitHub contribution totals, current streak and longest streak for MisTraleuh"/>
 </div>
 
 <p align="center">
