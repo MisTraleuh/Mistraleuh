@@ -79,7 +79,7 @@ const mistrale = {
   <tr>
     <td align="center"><b>DevOps</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,gitlab,jenkins,linux,nginx&theme=dark" alt="devops"/>
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,gitlab,jenkins,linux,nginx&theme=dark" alt="DevOps: Docker, Kubernetes, GitHub Actions, GitLab, Jenkins, Linux and NGINX"/>
     </td>
   </tr>
   <tr>
