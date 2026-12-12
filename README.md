@@ -73,7 +73,7 @@ const mistrale = {
   <tr>
     <td align="center"><b>Database</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,firebase&theme=dark" alt="database"/>
+      <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis,firebase&theme=dark" alt="Databases: MongoDB, MySQL, PostgreSQL, Redis and Firebase"/>
     </td>
   </tr>
   <tr>
