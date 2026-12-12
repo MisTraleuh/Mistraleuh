@@ -134,12 +134,12 @@ const mistrale = {
 
 <div align="center">
   <a href="mailto:mistraleuh@gmail.com">
-    <img src="https://img.shields.io/badge/Let%27s%20build%20something-mistraleuh%40gmail.com-EAF711?style=for-the-badge&labelColor=0d1117"/>
+    <img src="https://img.shields.io/badge/Let%27s%20build%20something-mistraleuh%40gmail.com-EAF711?style=for-the-badge&labelColor=0d1117" alt="Let’s build something — email mistraleuh@gmail.com"/>
   </a>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EAF711,50:1a1f29,100:0d1117&height=120&section=footer&animation=fadeIn" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EAF711,50:1a1f29,100:0d1117&height=120&section=footer&animation=fadeIn" width="100%" alt=""/>
 
 <div align="center">
-  <sub>Last updated: May 25, 2026 · Made with ☕ and stubbornness by <a href="https://github.com/MisTraleuh">MisTrale</a></sub>
+  <sub>Last updated: December 14, 2026 · Made with ☕ and stubbornness by <a href="https://github.com/MisTraleuh">MisTrale</a></sub>
 </div>
