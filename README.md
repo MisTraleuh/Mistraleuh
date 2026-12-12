@@ -6,10 +6,10 @@
 
   <br/><br/>
 
-  <a href="https://mistraleuh.github.io/"><img src="https://img.shields.io/badge/Portfolio-mistraleuh.github.io-EAF711?style=flat-square&labelColor=0d1117&logo=internetexplorer&logoColor=EAF711"/></a>
-  <a href="mailto:mistraleuh@gmail.com"><img src="https://img.shields.io/badge/Email-mistraleuh%40gmail.com-EAF711?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=EAF711"/></a>
-  <a href="https://discord.com/users/474143573928050710"><img src="https://img.shields.io/badge/Discord-MisTrale-EAF711?style=flat-square&labelColor=0d1117&logo=discord&logoColor=EAF711"/></a>
-  <a href="https://www.fiverr.com/mistrale"><img src="https://img.shields.io/badge/Fiverr-Profile-EAF711?style=flat-square&labelColor=0d1117&logo=fiverr&logoColor=EAF711"/></a>
+  <a href="https://mistraleuh.github.io/"><img src="https://img.shields.io/badge/Portfolio-mistraleuh.github.io-EAF711?style=flat-square&labelColor=0d1117&logo=internetexplorer&logoColor=EAF711" alt="Portfolio — mistraleuh.github.io"/></a>
+  <a href="mailto:mistraleuh@gmail.com"><img src="https://img.shields.io/badge/Email-mistraleuh%40gmail.com-EAF711?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=EAF711" alt="Email Nathan at mistraleuh@gmail.com"/></a>
+  <a href="https://discord.com/users/474143573928050710"><img src="https://img.shields.io/badge/Discord-MisTrale-EAF711?style=flat-square&labelColor=0d1117&logo=discord&logoColor=EAF711" alt="MisTrale on Discord"/></a>
+  <a href="https://www.fiverr.com/mistrale"><img src="https://img.shields.io/badge/Fiverr-Profile-EAF711?style=flat-square&labelColor=0d1117&logo=fiverr&logoColor=EAF711" alt="MisTrale on Fiverr"/></a>
   <br/>
   <a href="https://github.com/MisTraleuh"><img src="https://komarev.com/ghpvc/?username=MisTraleuh&label=PROFILE+VIEWS&color=EAF711&style=flat-square&labelColor=0d1117"/></a>
   <a href="https://github.com/MisTraleuh?tab=followers"><img src="https://img.shields.io/github/followers/MisTraleuh?label=FOLLOWERS&style=flat-square&color=EAF711&labelColor=0d1117"/></a>
