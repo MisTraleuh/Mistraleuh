@@ -85,7 +85,7 @@ const mistrale = {
   <tr>
     <td align="center"><b>Tools</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=git,vim,vscode,figma,postman&theme=dark" alt="tools"/>
+      <img src="https://skillicons.dev/icons?i=git,vim,vscode,figma,postman&theme=dark" alt="Tools: Git, Vim, Visual Studio Code, Figma and Postman"/>
     </td>
   </tr>
 </table>
