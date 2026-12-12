@@ -55,7 +55,7 @@ const mistrale = {
   <tr>
     <td align="center"><b>Frontend</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=react,vue,svelte,angular,nextjs,tailwind&theme=dark" alt="frontend"/>
+      <img src="https://skillicons.dev/icons?i=react,vue,svelte,angular,nextjs,tailwind&theme=dark" alt="Frontend: React, Vue, Svelte, Angular, Next.js and Tailwind CSS"/>
     </td>
   </tr>
   <tr>
