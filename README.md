@@ -49,7 +49,7 @@ const mistrale = {
   <tr>
     <td align="center" width="120"><b>Languages</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,dart,bash&theme=dark" alt="languages"/>
+      <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,dart,bash&theme=dark" alt="Languages: C, C++, Python, JavaScript, TypeScript, Dart and Bash"/>
     </td>
   </tr>
   <tr>
