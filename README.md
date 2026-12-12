@@ -67,7 +67,7 @@ const mistrale = {
   <tr>
     <td align="center"><b>Mobile</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="mobile"/>
+      <img src="https://skillicons.dev/icons?i=flutter&theme=dark" alt="Mobile: Flutter"/>
     </td>
   </tr>
   <tr>
