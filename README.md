@@ -61,7 +61,7 @@ const mistrale = {
   <tr>
     <td align="center"><b>Backend</b></td>
     <td align="left">
-      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask,django,fastapi&theme=dark" alt="backend"/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,flask,django,fastapi&theme=dark" alt="Backend: Node.js, Express, NestJS, Flask, Django and FastAPI"/>
     </td>
   </tr>
   <tr>
